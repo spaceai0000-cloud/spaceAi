@@ -1,2 +1,2 @@
 # spaceAi
-SpaceAI Dynamic Island with a own compiler.
+SpaceAI Dynamic Island with an own compiler.
